@@ -1,0 +1,6 @@
+1- first using passport for making auth cycle
+2- make product and category model and using seeder to set data in the tables
+3- make cart and cart items for the user with status as number and use enum files
+4- set the base for creating payment
+5- make integration with paymob
+6- make integration with another payment gate ways 
